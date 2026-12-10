@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Docs"
+  short_description: "Grill a plan and write the docs as you go"
+policy:
+  allow_implicit_invocation: false

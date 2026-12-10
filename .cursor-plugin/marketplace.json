@@ -1,0 +1,13 @@
+{
+  "name": "grillspec",
+  "owner": {
+    "name": "Joao Araujo"
+  },
+  "plugins": [
+    {
+      "name": "grillspec",
+      "source": "./",
+      "description": "Engineering flow: grill → spec → tickets → implement → review."
+    }
+  ]
+}

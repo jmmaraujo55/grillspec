@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "grillspec",
+  "description": "Agent skills for a spec-driven engineering flow.",
+  "owner": {
+    "name": "Joao Araujo"
+  },
+  "plugins": [
+    {
+      "name": "grillspec",
+      "description": "Engineering flow: grill → spec → tickets → implement → review.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

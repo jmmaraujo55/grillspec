@@ -1,0 +1,11 @@
+{
+  "name": "grillspec",
+  "version": "0.1.0",
+  "description": "Spec-driven engineering skills: grill → spec → tickets → implement → review, with local-markdown, GitHub Issues and Jira trackers, TDD, domain modeling and diagnosis.",
+  "author": {
+    "name": "Joao Araujo"
+  },
+  "repository": "https://github.com/jmmaraujo55/grillspec",
+  "license": "MIT",
+  "keywords": ["engineering", "spec", "tickets", "tdd", "review", "github-issues", "jira", "grilling"]
+}
