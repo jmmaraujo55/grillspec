@@ -97,7 +97,7 @@ Invoke a skill by name (`$spec`, `$grill-docs`) or pick it from `/skills`.
 cursor-agent plugin marketplace add https://github.com/jmmaraujo55/grillspec
 ```
 
-Then enable the `grillspec` plugin in Cursor's plugin settings. Skills are available as `/spec`, `/grill-docs`, etc.
+Then run `/plugins` inside the agent and install `grillspec` from that marketplace. Skills are available as `/spec`, `/grill-docs`, etc.
 
 ### Any other agent
 
@@ -106,6 +106,10 @@ npx skills@latest add jmmaraujo55/grillspec
 ```
 
 Install **all** the skills together: `spec`, `tickets`, `review`, `wayfinder` and `implement` read the tracker rules that live in `setup`.
+
+### Name collisions
+
+Claude Code namespaces plugin skills (`/grillspec:spec`), so nothing collides there. Other agents may not. In Cursor, and in loose-file installs via `npx skills`, a skill here that shares its name with one you already have (`spec`, `tdd`, `prototype`, `research`, `implement`, …) is shadowed by it. In those agents, don't keep grillspec alongside [mattpocock/skills](https://github.com/mattpocock/skills) or another pack with the same skill names — remove one first.
 
 ### Then, once per repo (optional)
 
